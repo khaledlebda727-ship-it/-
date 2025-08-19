@@ -1,0 +1,115 @@
+body {
+  background-color: #000;
+  color: #ff0000;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+  border-bottom: 2px solid #ff0000;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: #111;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ff0000;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+body {
+  background-color: black;
+  color: white;
+}
+
+h1 {
+  color: red;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #000; /* خلفية الموقع أسود */
+  color: #fff; /* الكتابة بيضاء */
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #111;
+  color: #ff0000; /* أحمر */
+  text-align: center;
+  padding: 20px;
+  animation: fadeIn 2s ease-in-out; /* أنيميشن */
+}
+
+header h1 {
+  font-size: 36px;
+  margin: 0;
+}
+
+section {
+  padding: 30px;
+  animation: slideUp 1.5s ease-in-out;
+}
+
+h2, h3 {
+  color: #ff0000; /* العناوين باللون الأحمر */
+}
+
+/* شكل البطاقات */
+.card {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  transition: 0.3s;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.7);
+}
+
+/* روابط */
+a {
+  color: #ff4444;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* أنيميشن */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes slideUp {
+  from {transform: translateY(50px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}
